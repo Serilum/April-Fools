@@ -1,7 +1,7 @@
 package com.serilum.aprilfools.config;
 
 import com.serilum.aprilfools.util.Reference;
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 
 import java.util.Arrays;
 import java.util.HashMap;

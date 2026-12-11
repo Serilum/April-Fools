@@ -3,7 +3,7 @@ package com.serilum.aprilfools.features;
 import com.serilum.aprilfools.config.ConfigHandler;
 import com.serilum.aprilfools.util.Reference;
 import com.serilum.aprilfools.util.Util;
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 import net.minecraft.core.Holder;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;

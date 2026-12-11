@@ -1,7 +1,7 @@
 package com.serilum.aprilfools.forge.events;
 
 import com.serilum.aprilfools.events.FoolsBlockEvents;
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import net.minecraft.world.level.Level;
 import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.eventbus.api.bus.BusGroup;

@@ -2,10 +2,10 @@ package com.serilum.aprilfools;
 
 import com.serilum.aprilfools.events.FoolsClientTickEvents;
 import com.serilum.aprilfools.events.FoolsSoundEvents;
-import com.natamus.collective.fabric.callbacks.CollectiveSoundEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveSoundEvents;
 import net.fabricmc.api.ClientModInitializer;
 import com.serilum.aprilfools.util.Reference;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.resources.sounds.SoundInstance;

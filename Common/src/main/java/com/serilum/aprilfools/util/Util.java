@@ -2,7 +2,7 @@ package com.serilum.aprilfools.util;
 
 import com.serilum.aprilfools.config.ConfigHandler;
 import com.serilum.aprilfools.data.Variables;
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.Registries;

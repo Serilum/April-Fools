@@ -3,7 +3,7 @@ package com.serilum.aprilfools.features;
 import com.serilum.aprilfools.config.ConfigHandler;
 import com.serilum.aprilfools.data.Variables;
 import com.serilum.aprilfools.util.Util;
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.animal.cow.Cow;
 import net.minecraft.world.entity.player.Player;

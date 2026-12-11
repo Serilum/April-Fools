@@ -4,9 +4,9 @@
   "package": "com.serilum.aprilfools.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "AbstractBedBlockMixin",
     "AbstractCowMixin",
     "ArrowMixin",
-    "BedBlockMixin",
     "CreeperMixin",
     "WanderingTraderSpawnerInvoker",
     "WanderingTraderSpawnerMixin"
