@@ -29,7 +29,7 @@ public class FoolsEntityEvents {
 			ItemEntity itemEntity = (ItemEntity)entity;
 			ItemStack itemStack = itemEntity.getItem();
 			if (itemStack.getItem().equals(Items.POTATO)) {
-				MakePotatoPoisonous.init(level, itemEntity, itemStack);
+				MakePotatoPoisonous.init(itemEntity, itemStack);
 			}
 		}
 		else if (entity instanceof Skeleton) {

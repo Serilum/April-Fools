@@ -15,7 +15,7 @@ public class MakeCatsBarkDogsMeow {
 
 		SoundEvent soundEvent;
 		float volume;
-		if (rawName.contains(".wolf")) {
+		if (rawName.contains("wolf")) {
 			soundEvent = Sounds.FOOLS_CAT_SOUND_EVENT;
 			volume = 0.55F;
 		}

@@ -38,10 +38,36 @@ public class Util {
 		return chance * multiplier;
 	}
 
+	public static boolean isIdleCatOrWolfSound(String rawName) {
+		if (!rawName.startsWith("minecraft:entity.")) {
+			return false;
+		}
+
+		String[] soundNameParts = rawName.split("\\.");
+		if (soundNameParts.length != 3) {
+			return false;
+		}
+
+		String soundEntityName = soundNameParts[1];
+		if (!soundEntityName.contains("cat") && !soundEntityName.contains("wolf")) {
+			return false;
+		}
+
+		return Variables.idleCatAndWolfSounds.contains(soundNameParts[2]);
+	}
+
 	public static MobEffect getRandomMobEffect(Level level) {
 		Registry<MobEffect> mobEffectRegistry = level.registryAccess().registryOrThrow(Registries.MOB_EFFECT);
 
 		return mobEffectRegistry.get(getRandomSetElement(mobEffectRegistry.keySet()));
+	}
+
+	public static int getArrowEffectDuration(MobEffect mobEffect) {
+		if (mobEffect.isInstantenous()) {
+			return 1;
+		}
+
+		return 200;
 	}
 
 	static <E> E getRandomSetElement(Set<E> set) {

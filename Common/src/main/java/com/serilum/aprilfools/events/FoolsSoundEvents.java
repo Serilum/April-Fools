@@ -12,7 +12,7 @@ public class FoolsSoundEvents {
 		}
 
 		String rawName = soundInstance.getLocation().toString();
-		if (rawName.contains("ambient") && (rawName.contains(".wolf") || rawName.contains(".cat"))) {
+		if (Util.isIdleCatOrWolfSound(rawName)) {
 			return !MakeCatsBarkDogsMeow.init(soundEngine, soundInstance, rawName);
 		}
 

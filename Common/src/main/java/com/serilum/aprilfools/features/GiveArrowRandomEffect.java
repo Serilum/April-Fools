@@ -30,7 +30,7 @@ public class GiveArrowRandomEffect {
 		}
 
 		MobEffect mobEffect = Util.getRandomMobEffect(level);
-		arrow.addEffect(new MobEffectInstance(mobEffect));
+		arrow.addEffect(new MobEffectInstance(mobEffect, Util.getArrowEffectDuration(mobEffect)));
 		arrow.addTag(Reference.MOD_ID + ".foolsarrow");
 	}
 }
