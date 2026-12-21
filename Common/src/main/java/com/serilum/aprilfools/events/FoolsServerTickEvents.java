@@ -8,6 +8,8 @@ public class FoolsServerTickEvents {
 	private static int serverTickDelay = 0;
 
 	public static void onServerTick(MinecraftServer server) {
+		Variables.potatoBlocksBroken.clear();
+
 		if (serverTickDelay > 0) {
 			serverTickDelay -= 1;
 			return;
