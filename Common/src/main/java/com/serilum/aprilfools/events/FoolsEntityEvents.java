@@ -1,5 +1,6 @@
 package com.serilum.aprilfools.events;
 
+import com.serilum.aprilfools.features.GiveArrowRandomEffect;
 import com.serilum.aprilfools.features.GiveSkeletonSwordAndShield;
 import com.serilum.aprilfools.features.MakePotatoPoisonous;
 import com.serilum.aprilfools.util.Util;
@@ -21,14 +22,14 @@ public class FoolsEntityEvents {
 			return;
 		}
 
-		if (entity instanceof Arrow) {
-			//GiveArrowRandomEffect.init(level, (Arrow)entity);
+		if (entity instanceof Arrow arrow) {
+			GiveArrowRandomEffect.init(level, arrow);
 		}
 		else if (entity instanceof ItemEntity) {
 			ItemEntity itemEntity = (ItemEntity)entity;
 			ItemStack itemStack = itemEntity.getItem();
 			if (itemStack.getItem().equals(Items.POTATO)) {
-				MakePotatoPoisonous.init(level, itemEntity, itemStack);
+				MakePotatoPoisonous.init(itemEntity, itemStack);
 			}
 		}
 		else if (entity instanceof Skeleton) {
