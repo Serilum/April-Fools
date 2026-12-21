@@ -9,6 +9,7 @@ import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.arrow.Arrow;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 
 public class GiveArrowRandomEffect {
@@ -17,7 +18,7 @@ public class GiveArrowRandomEffect {
 			return;
 		}
 
-		if (arrow.entityTags().contains(Reference.MOD_ID + ".istipped")) {
+		if (arrow.getPickupItemStackOrigin().is(Items.TIPPED_ARROW)) {
 			return;
 		}
 
@@ -32,7 +33,7 @@ public class GiveArrowRandomEffect {
 
 		Holder<MobEffect> mobEffectHolder = Util.getRandomMobEffect(level);
 		if (mobEffectHolder != null) {
-			arrow.addEffect(new MobEffectInstance(mobEffectHolder));
+			arrow.addEffect(new MobEffectInstance(mobEffectHolder, Util.getArrowEffectDuration(mobEffectHolder.value())));
 			arrow.addTag(Reference.MOD_ID + ".foolsarrow");
 		}
 	}
