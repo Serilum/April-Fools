@@ -32,7 +32,7 @@ public class ConfigHandler extends DuskConfig {
 			"If cats should bark and dogs should meow."
 		));
 		configMetaData.put("makePlayersSleepWithFeetOnPillow", Arrays.asList(
-			"If players should sleep in beds the opposite way, with their feet on the pillow."
+			"If players and villagers should sleep in beds the opposite way, with their feet on the pillow."
 		));
 		configMetaData.put("makeWanderingTraderSpawnWithDonkeys", Arrays.asList(
 			"If the Wandering Trader should spawn with two donkeys instead of llamas."

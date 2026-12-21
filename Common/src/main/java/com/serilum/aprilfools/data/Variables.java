@@ -17,4 +17,5 @@ public class Variables {
 
 	public static final List<BlockPos> potatoBlocksBroken = new ArrayList<BlockPos>();
 	public static final List<Item> otherBuckets = new ArrayList<Item>(Arrays.asList(Items.LAVA_BUCKET, Items.WATER_BUCKET));
+	public static final List<String> idleCatAndWolfSounds = Arrays.asList("ambient", "stray_ambient", "purr", "purreow", "pant", "whine");
 }
